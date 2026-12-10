@@ -73,3 +73,8 @@ pub use error::Error;
 pub use node::{NodeId, NodeKind};
 pub use value::Value;
 pub use witness::Witness;
+
+/// Compiles and runs the Rust examples in `README.md` as doc tests.
+#[cfg(doctest)]
+#[doc = include_str!("../README.md")]
+struct ReadmeDoctests;
